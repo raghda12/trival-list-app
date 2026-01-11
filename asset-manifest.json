@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/trival-list-app/static/css/main.06a7bfc2.css",
+    "main.js": "/trival-list-app/static/js/main.d1ecdd54.js",
+    "static/js/453.20af53e9.chunk.js": "/trival-list-app/static/js/453.20af53e9.chunk.js",
+    "index.html": "/trival-list-app/index.html",
+    "main.06a7bfc2.css.map": "/trival-list-app/static/css/main.06a7bfc2.css.map",
+    "main.d1ecdd54.js.map": "/trival-list-app/static/js/main.d1ecdd54.js.map",
+    "453.20af53e9.chunk.js.map": "/trival-list-app/static/js/453.20af53e9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.06a7bfc2.css",
+    "static/js/main.d1ecdd54.js"
+  ]
+}
